@@ -1,0 +1,5 @@
+{
+  "name": "ChartMatch AI",
+  "description": "Upload a chart image and a CSV dataset. The AI identifies the chart type and checks if your data can recreate it, generating all possible visualizations.",
+  "requestFramePermissions": []
+}
